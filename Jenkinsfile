@@ -14,7 +14,7 @@ pipeline {
         }
         stage('deployement stage'){
             steps {
-                sh 'scp target/sr-technolgies.war root@192.168.56.105:/root/tomcat/apache-tomcat-10.1.62/webapps'
+                sh 'scp target/srs-technologies.war root@192.168.56.105:/root/tomcat/apache-tomcat-10.1.62/webapps'
             }
         }
         stage('tomcat start'){
